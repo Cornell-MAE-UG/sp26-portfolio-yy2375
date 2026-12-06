@@ -3,8 +3,8 @@ layout: project
 title: "Automobile A/C Refrigerant Conversion: R-134a to R-1234yf"
 description: "Thermodynamic redesign and performance comparison of a 6.50 kW vapor-compression automotive air-conditioning cycle."
 technologies: ["Thermodynamics", "Vapor-Compression Cycles", "ASHRAE Property Tables"]
-image: /assets/images/[PLACEHOLDER: main-thumbnail.jpg]
-imagealt: "[PLACEHOLDER: Short description of the main project image]"
+image: "/assets/images/Screenshot%202026-12-06%20175750.png"
+imagealt: "ENGRD 2210 HW"
 featured: true
 ---
 
@@ -12,21 +12,23 @@ featured: true
 
 This project evaluates converting an automobile vapor-compression air-conditioning system from R-134a to R-1234yf while holding the evaporator cooling capacity (**6.50 kW**), evaporator temperature (**5°C**), condenser temperature (**50°C**), and compressor isentropic efficiency (**75%**) constant.
 
-![Cycle Schematic](sp26-portfolio-yy2375/assets/images/Screenshot 2026-12-06 173753.png)
+![Cycle Schematic](/sp26-portfolio-yy2375/assets/images/Screenshot%202026-12-06%20173753.png)
 
 ---
 
 ## Pressures, States & Performance Calculations
 
-![R-1234yf Calculations](sp26-portfolio-yy2375//assets/images/[parta-c.jpg])(sp26-portfolio-yy2375//assets/images/partd.jpg)
+![R-1234yf Calculations Parts A–C](/sp26-portfolio-yy2375/assets/images/parta-c.jpg)
 
-![R-1234yf State Table](sp26-portfolio-yy2375/assets/images/Screenshot 2026-12-06 172430.png)
+![R-1234yf Calculations Part D](/sp26-portfolio-yy2375/assets/images/partd.jpg)
+
+![R-1234yf State Table](/sp26-portfolio-yy2375/assets/images/Screenshot%202026-12-06%20172430.png)
 
 ---
 
 ## R-134a vs. R-1234yf Comparison
 
-![Performance Comparison Table](sp26-portfolio-yy2375/assets/images/Screenshot 2026-12-06 172323.png)
+![Performance Comparison Table](/sp26-portfolio-yy2375/assets/images/Screenshot%202026-12-06%20172323.png)
 
 ---
 
